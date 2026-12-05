@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # The build output is static, so build it on the native platform even when the image is for another one.
-FROM --platform=$BUILDPLATFORM node:26.13.1-bookworm-slim AS deps
+FROM --platform=$BUILDPLATFORM node:26.14.0-bookworm-slim AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
